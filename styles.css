@@ -17,6 +17,7 @@
     --black: #000000;
     --white: #FFFFFF;
     --navy: #335497;
+    --darknavy: #04173E;
     --lightpink: #F59BDE;
     --darkpink: #A8007B;
     /* navigation bar */
@@ -37,10 +38,31 @@
 }
 
 body {
+    background-repeat: no-repeat;
+    background-position: -40vw -47vw, center bottom -170px, center;
+    background-size: 150% auto, 100% auto, cover;
     color: var(--white);
     font-family: var(--dogica);
     background-color: var(--navy);
+    background-image: 
+    url("images/dottop.png"),
+    url("images/dotbottom.png"),
+    linear-gradient(180deg, var(--darknavy) 5.13%, var(--navy) 54.69%);
     margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex-grow: 1;
+    padding-bottom: 70px;
+}
+
+footer {
+    text-align: center;
+    font-size: 10px;
+    padding: 20px;
 }
 
 #taskEmoji, #randomEmoji, #progressEmoji {
@@ -104,6 +126,9 @@ h1 {
 #greeting-container {
     text-transform: uppercase;
     padding: 30px 0 25px 4%;
+    display: flex;
+    align-items: center;
+    gap: 25px;
 }
 
 #pageGreeting {
@@ -115,7 +140,7 @@ h1 {
     display: flex;
     align-items: center;
     list-style: none;
-    gap: 50px;
+    gap: 100px;
 }
 
 nav {
@@ -167,6 +192,51 @@ nav ul li a.active {
 
 nav ul li a.active:hover {
     color: var(--white);
+}
+
+/* dashboard page */
+
+#comingUp {
+    font-family: var(--dogicabold);
+    display: flex;
+    gap: 10px;
+    padding: 15px 45px 15px 90px;
+    background: linear-gradient(
+        to right,
+        var(--lightpink) 0%,
+        var(--darkpink) 20%
+    );
+    margin-top: 40px;
+    margin-bottom: 50px;
+    width: 30%;
+    border-left: none;
+}
+
+.dashboardTask {
+    display: grid;
+    grid-template-columns: 45% 25% 30%;
+    padding-left: 65px;
+    padding-top: 30px;
+    align-items: center;
+}
+
+#noTasks {
+    padding: 30px 45px 15px 90px;
+}
+
+#noTasks p {
+    font-family: var(--dogicabold);
+    padding-bottom: 30px;
+}
+
+#noTasks a {
+    text-decoration: none;
+    color: var(--white);
+}
+
+#noTasks a:hover {
+    filter: brightness(80%);
+    filter: drop-shadow(0 0 10px var(--white));
 }
 
 
