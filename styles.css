@@ -1221,6 +1221,10 @@ th {
         padding-bottom: 25px;
     }
 
+    #namePromptDialog input {
+        margin-top: 20px;
+    }
+
     .dialogHeader {
         padding: 8px;
     }
@@ -1228,6 +1232,7 @@ th {
     .dialogHeader button {
         font-size: 14px;
         padding: 8px;
+        line-height: 1.5;
     }
 
     .taskNameRow {
@@ -1433,6 +1438,14 @@ th {
 
     #reset, #newTask {
         font-size: 10px;
+    }
+
+    #namePromptDialog input {
+        margin-top: 20px;
+    }
+
+    #name {
+        width: 50%;
     }
 
     #pageGreeting, #page-header h1, #taskEmoji {
