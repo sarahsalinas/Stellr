@@ -755,6 +755,7 @@ th {
     background-color: var(--navy);
     /* high just in case */
     z-index: 10;
+    overflow-y: auto;
 }
 
 #focus-image {

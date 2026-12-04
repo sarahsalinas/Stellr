@@ -49,7 +49,7 @@
                         <button type="button" id="closeButton" aria-label="close task form">x</button>
                     </div>
                     <div class="taskNameRow">
-                        <label for="taskName"><< Task name:</label>
+                        <label for="taskName">&lt;&lt; Task name:</label>
                         <input type="text" id="taskName" name="taskName" placeholder="Grocery Shopping" required>
                     </div>
                     <div class="taskOption">
@@ -86,7 +86,7 @@
                         <button type="button" id="closeFocusButtonDialog" aria-label="close focus form">x</button>
                     </div>
                     <div id="focusModeHeader">
-                        <h2><< Focus Mode</h2>
+                        <h2>&lt;&lt; Focus Mode</h2>
                         <p id="sparkle">D</p>
                     </div>
                     <p id="focusModeTaskName"></p>
@@ -105,7 +105,7 @@
                 </form>
             </dialog>
             <!-- FOCUS TIMER SESSION BEGINS, INITIALLY HIDDEN -->
-            <section id="focusTimer" hidden>
+            <div id="focusTimer" hidden>
                 <div id="focus-image">
                     <img src="images/pixelart.png" alt="pixel art of a boy">
                 </div>
@@ -136,14 +136,14 @@
                         <input type="button" id="addTimeCancelButton" value="Cancel">
                     </form>
                 </dialog>
-            </section>
+            </div>
             <!-- FINISHED FOCUS MODE DIALOG -->
             <dialog id="completeTaskDialog">
                 <div class="dialogHeader focusDialogHeader">
                     <button type="button" id="closeFinishedFocusButton" aria-label="close finished focused session">x</button>
                 </div>
                 <div id="goodJobHeader">
-                    <h3><< Good Job!</h3>
+                    <h3>&lt;&lt; Good Job!</h3>
                     <p id="goodJobEmoji">jm</p>
                 </div>
                 <div id="elapsedTimeDiv">
@@ -166,7 +166,7 @@
                 <button type="button" id="cancelComplete">Cancel</button>
             </dialog>
             <!-- TASKS CREATED -->
-            <section id="tasksContainer">
+            <div id="tasksContainer">
                 <table>
                     <thead>
                         <tr>
@@ -179,7 +179,7 @@
 
                     </tbody>
                 </table>
-            </section>
+            </div>
         </main>
         <footer>
             <p>&copy; Stellr made by Sarah Salinas</p>
