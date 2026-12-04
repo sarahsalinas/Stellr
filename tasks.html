@@ -45,21 +45,31 @@
             <button id="newTask">NEW +</button>
             <dialog id="newTaskDialogBox">
                 <form id="newTaskForm">
-                    <button type="button" id="closeButton" aria-label="close task form">x</button>
-                    <label for="taskName">Task name</label>
-                    <input type="text" id="taskName" name="taskName" placeholder="Task name..." required>
-                    <label for="taskDate">Date</label>
-                    <input type="date" id="taskDate" name="taskDate" required>
-                    <label for="recurring">Recurring</label>
-                    <select name="recurring" id="recurring">
+                    <div class="dialogHeader">
+                        <button type="button" id="closeButton" aria-label="close task form">x</button>
+                    </div>
+                    <div class="taskNameRow">
+                        <label for="taskName"><< Task name:</label>
+                        <input type="text" id="taskName" name="taskName" placeholder="Grocery Shopping" required>
+                    </div>
+                    <div class="taskOption">
+                        <label for="taskDate">Date</label>
+                        <input type="date" id="taskDate" name="taskDate" required>
+                    </div>
+                    <div class="recurringOption">
+                        <label for="recurring">Recurring</label>
+                        <select name="recurring" id="recurring">
                         <option value="None">None</option>
                         <option value="Daily">Daily</option>
                         <option value="Weekly">Weekly</option>
                         <option value="Monthly">Monthly</option>
                       </select>
-                    <input type="submit" id="submitTaskButton" value="Create Task">
-                    <input type="button" id="cancelButton" value="Cancel">
-                    <button type="button" id="deleteTaskButton" hidden>Delete Task</button>
+                    </div>
+                    <div class="taskDialogOptions">
+                        <input type="submit" id="submitTaskButton" value="Create Task">
+                        <input type="button" id="cancelButton" value="Cancel">
+                        <button type="button" id="deleteTaskButton" hidden>Delete Task</button>
+                    </div>
                 </form>
             </dialog>
             <!-- delete confirmation dialog box -->
@@ -72,8 +82,13 @@
             <!-- FOCUS TIMER DIALOG BOX -->
             <dialog id="focusDialogBox">
                 <form id="focusForm">
-                    <button type="button" id="closeFocusButtonDialog" aria-label="close focus form">x</button>
-                    <h2>Focus Mode</h2>
+                    <div class="dialogHeader focusDialogHeader">
+                        <button type="button" id="closeFocusButtonDialog" aria-label="close focus form">x</button>
+                    </div>
+                    <div id="focusModeHeader">
+                        <h2><< Focus Mode</h2>
+                        <p id="sparkle">D</p>
+                    </div>
                     <p id="focusModeTaskName"></p>
                     <label for="focusLength">Focus for:</label>
                     <select name="focusLength" id="focusLength">
@@ -83,8 +98,10 @@
                         <option value="120">2 hours</option>
                         <option value="240">4 hours</option>
                       </select>
-                    <input type="submit" value="Start!">
-                    <input type="button" id="focusCancelButton" value="Cancel">
+                    <div class="taskDialogOptions focusDialogOptions">
+                        <input type="submit" id="focusStartButton" value="Start!">
+                        <input type="button" id="focusCancelButton" value="Cancel">
+                    </div>
                 </form>
             </dialog>
             <!-- FOCUS TIMER SESSION BEGINS, INITIALLY HIDDEN -->
@@ -115,20 +132,31 @@
                             <option value="120">2 hours</option>
                             <option value="240">4 hours</option>
                         </select>
-                        <input type="submit" value="Add Time">
+                        <input type="submit" id="addTimeSubmit" value="Add Time">
                         <input type="button" id="addTimeCancelButton" value="Cancel">
                     </form>
                 </dialog>
             </section>
             <!-- FINISHED FOCUS MODE DIALOG -->
             <dialog id="completeTaskDialog">
-                <button type="button" id="closeFinishedFocusButton" aria-label="close finished focused session">x</button>
-                <h3>Good Job!</h3>
-                <p>Elapsed time: </p>
-                <p id="elapsedTime"></p>
-                <p>Total time spent on</p>
-                <p id="completeFocusTask"></p>
-                <p id="totalTimeSpent"></p>
+                <div class="dialogHeader focusDialogHeader">
+                    <button type="button" id="closeFinishedFocusButton" aria-label="close finished focused session">x</button>
+                </div>
+                <div id="goodJobHeader">
+                    <h3><< Good Job!</h3>
+                    <p id="goodJobEmoji">jm</p>
+                </div>
+                <div id="elapsedTimeDiv">
+                    <p>Elapsed time: </p>
+                    <p id="elapsedTime"></p>
+                </div>
+                <div id="totalTimeDiv">
+                    <p>Total time spent on:</p>
+                    <p id="completeFocusTask"></p>
+                </div>
+                <div id="totalTimeRow">
+                    <p id="totalTimeSpent"></p>
+                </div>
                 <input type="button" id="closeFinishedFocusButton2" value="Close">
             </dialog>
             <dialog id="completeTaskConfirmDialog">
