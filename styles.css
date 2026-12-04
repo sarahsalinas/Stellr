@@ -812,6 +812,10 @@ th {
 }
 
 /* progress page */
+#numberCompleted, #taskWord {
+    font-family: var(--dogicabold);
+}
+
 #tasksCompleted {
     display: flex;
     gap: 10px;
@@ -950,7 +954,7 @@ th {
         margin-top: 20px;
     }
 
-    #page-header h1, #taskEmoji {
+    #page-header h1, #taskEmoji, #progressEmoji {
         font-size: 20px;
     }
 
@@ -1006,6 +1010,197 @@ th {
         border-top: 1px solid var(--white);
         padding-top: 45px;
     }
+
+    /* progress page */
+    #tasksCompleted {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 12px;
+        padding: 4px 25px 4px 20px;
+        background: linear-gradient( to right, var(--lightpink) 0%, var(--darkpink) 50% );
+        margin: 0;
+    }
+
+    #inProgressTable th:nth-child(2), #completedTable th:nth-child(2), #completedTable th:nth-child(3) {
+        display: none;
+    }
+
+    #inProgressTable, #completedTable {
+        display: block;
+        margin-top: 35px;
+        font-size: 12px;
+    }
+
+    #inProgressTable thead, #completedTable thead {
+        display: block;
+    }
+
+    #inProgressTable thead tr, #completedTable thead tr{
+        display: flex;
+        justify-content: space-between;
+        padding: 15px;
+    }
+
+    #inProgressTable th, #completedTable th{
+        width: auto;
+        border: none;
+        padding: 0;
+    }
+
+    #inProgressTable tbody:not([hidden]), #completedTable tbody:not([hidden]) {
+        display: block;
+    }
+
+    #inProgressTable tbody tr, #completedTable tbody tr {
+        display: grid;
+        grid-template-columns: 1fr;
+        background-color: var(--softnavy);
+        border: 1px solid var(--white);
+        font-size: 10px;
+        margin: 15px;
+        padding: 15px;
+    }
+
+    #inProgressTable td, #completedTable td {
+        padding: 0;
+        line-height: 3.5;
+    }
+
+    #inProgressTable td:nth-child(2)::before, #completedTable td:nth-child(2)::before {
+        content: "Time spent";
+    }
+
+    #completedTable td:nth-child(3)::before {
+        content: "Date Completed";
+    }
+
+    #inProgressTable td:first-child, #completedTable td:first-child {
+        padding-left: 0;
+    }
+
+    #inProgressTable td:nth-child(2), #completedTable td:nth-child(2), #completedTable td:nth-child(3) {
+        display: flex;
+        justify-content: space-between;
+        font-size: 8px;
+    }
+
+    #completedTable {
+        border-top: 1px solid var(--white);
+        padding-top: 15px;
+    }
+
+    /* dialogs */
+    dialog {
+        width: 90%;
+        max-width: 90%;
+        height: auto;
+        max-height: 90dvh;
+        box-sizing: border-box;
+        padding: 15px;
+        overflow-y: auto;
+    }
+
+    .dialogHeader {
+        padding: 8px;
+    }
+
+    .dialogHeader button {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .taskNameRow {
+        font-size: 9px;
+        padding: 15px 0;
+        gap: 10px;
+    }
+
+    #taskName {
+        width: 15%;
+        min-width: 0;
+        font-size: 8px;
+    }
+
+    .taskOption, .recurringOption {
+        padding: 15px;
+        margin: 15px 0;
+        font-size: 9px;
+        gap: 10px;
+    }
+
+    #taskDate, #recurring {
+        font-size: 10px;
+        min-width: 0;
+        max-width: 60%;
+    }
+
+    #submitTaskButton, #deleteTaskButton, #cancelButton {
+        width: 45%;
+        height: auto;
+        padding: 20px 5px;
+        font-size: 9px;
+        box-sizing: border-box;
+    }
+
+    #newTaskDialogBox, #focusDialogBox {
+        min-height: 0;
+        padding-bottom: 5px;
+    }
+
+    .taskDialogOptions {
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 25px;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .taskDialogOptions input, .taskDialogOptions button {
+        width: 45%;
+        min-width: 0;
+        height: auto;
+        padding: 20px 5px;
+        font-size: 9px;
+        box-sizing: border-box;
+    }
+
+    #focusModeHeader {
+        gap: 10px;
+        padding: 15px 0;
+    }
+
+    #focusModeHeader h2, #sparkle {
+        font-size: 20px;
+        margin: 0;
+        padding: 0;
+        margin-top: 10px;
+    }
+
+    #focusModeTaskName {
+        font-size: 12px;
+        margin: 20px 0;
+        padding: 10px 0 0 30px;
+    }
+
+    #focusForm label {
+        font-size: 10px;
+        padding: 0 0 0 30px;
+        margin: 0;
+    }
+
+    #focusLength {
+        width: 50%;
+        font-size: 9px;
+        height: auto;
+        padding: 15px 15px;
+    }
+
+    #focusStartButton, #focusCancelButton {
+        width: 45%;
+        height: auto;
+        padding: 25px 5px;
+        font-size: 9px;
+    }
 }
 
 /* small mobile */
@@ -1037,5 +1232,20 @@ th {
 
     footer {
         font-size: 8px;
+    }
+
+    #inProgressTable th:first-child, #completedTable th:first-child {
+        font-size: 10px;
+    }
+
+    #inProgressTable td:first-child, #completedTable td:first-child {
+        font-size: 9px;
+    }
+    #tasksCompleted {
+        line-height: 2;
+    }
+
+    #submitTaskButton, #deleteTaskButton, #cancelButton {
+        font-size: 7px;
     }
 }
