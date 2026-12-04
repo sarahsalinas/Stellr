@@ -1143,8 +1143,8 @@ th {
     }
 
     #newTaskDialogBox, #focusDialogBox {
-        min-height: 0;
-        padding-bottom: 5px;
+        padding-bottom: 15px;
+        height: fit-content;
     }
 
     .taskDialogOptions {
@@ -1180,6 +1180,7 @@ th {
         font-size: 12px;
         margin: 20px 0;
         padding: 10px 0 0 30px;
+        line-height: 2;
     }
 
     #focusForm label {
@@ -1201,6 +1202,109 @@ th {
         padding: 25px 5px;
         font-size: 9px;
     }
+
+    /* focus mode */
+    #focus-image img {
+        width: 55%;
+        max-width: 220px;
+        height: auto;
+    }
+
+    #focus-image {
+        padding: 20px 0;
+    }
+
+    #focus-banner {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 12px;
+        padding: 18px;
+        flex-wrap: wrap;
+        line-height: 2;
+    }
+
+    #timerCountDown {
+        font-size: 2.5rem;
+        margin: 30px 0;
+    }
+
+    #focus-controls {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #pause, #end, #addTime {
+        width: 28%;
+        min-width: 0;
+        height: auto;
+        padding: 20px 5px;
+        font-size: 8px;
+    }
+
+    #addTimeBox {
+        height: fit-content;
+        min-height: 0;
+        padding: 20px;
+        margin: auto;
+    }
+
+    #addTimeSubmit, #addTimeCancelButton {
+        margin-top: 10px;
+    }
+
+    /* good job dialog box */
+    #goodJobHeader h3, #goodJobEmoji {
+        font-size: 18px;
+    }
+
+    #elapsedTimeDiv, #totalTimeDiv {
+        margin: 20px 0;
+        padding: 0;
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    #completeTaskDialog {
+        margin: auto;
+        line-height: 1.6;
+        height: auto;
+        min-height: 0;
+        max-height: 90dvh;
+        overflow-y: auto;
+        padding-bottom: 20px;
+    }
+
+    #totalTimeSpent {
+        margin: 0;
+    }
+
+    #completeTaskDialog {
+        height: fit-content;
+        min-height: 0;
+        max-height: 90dvh;
+        margin: auto;
+    }
+
+    #completeTaskConfirmDialog {
+        height: fit-content;
+        padding-bottom: 10px;
+    }
+
+    #completeTaskConfirmDialog h3, #resetDialog h2 {
+        font-size: 14px;
+    }
+
+    #completeTaskConfirmDialog p, #resetDialog p{
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    #resetDialog {
+        height: fit-content;
+        padding-bottom: 10px;
+    }
+
 }
 
 /* small mobile */
@@ -1247,5 +1351,22 @@ th {
 
     #submitTaskButton, #deleteTaskButton, #cancelButton {
         font-size: 7px;
+    }
+
+    #focusModeHeader h2, #sparkle, #goodJobHeader h3, #goodJobEmoji {
+        font-size: 15px;
+
+    }
+
+    #focusForm label {
+        font-size: 8px;
+    }
+
+    #focusLength, #focusStartButton, #focusCancelButton {
+        font-size: 7px;
+    }
+
+    #closeFinishedFocusButton2 {
+        margin-left: 40px;
     }
 }
