@@ -831,6 +831,10 @@ th {
     font-family: var(--dogicabold);
 }
 
+#progressGreeting {
+    line-height: 2;
+}
+
 #tasksCompleted {
     display: flex;
     gap: 10px;
