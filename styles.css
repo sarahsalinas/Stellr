@@ -144,6 +144,11 @@ h1 {
     transform: translateY(3px);
 }
 
+#namePromptDialog input {
+    font-family: var(--dogica);
+    padding: 5px;
+}
+
 /* dashboard greeting */
 #greeting-container {
     text-transform: uppercase;
@@ -155,6 +160,7 @@ h1 {
 
 #pageGreeting {
     font-size: 40px;
+    line-height: 1.5;
 }
 
 /* nav */
@@ -873,7 +879,114 @@ th {
 /* tablet */
 
 @media screen and (max-width: 1024px) {
+    nav {
+        width: 100%;
+        box-sizing: border-box;
+    }
 
+    #nav-container-2 nav ul {
+        gap: 90px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    #comingUp {
+        width: 75%;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    .dashboardTask {
+        font-size: 12px;
+        line-height: 1.5;
+        grid-template-columns: 45% 30% 25%;
+    }
+
+    #pageGreeting {
+        font-size: 30px;
+        line-height: 1.5;
+    }
+
+    #greeting-container {
+        gap: 15px;
+        padding: 25px;
+    }
+
+    nav::after {
+        display: none;
+    }
+
+    #resetDialog {
+        box-sizing: border-box;
+    }
+
+    #resetDialog p {
+        line-height: 1.5;
+    }
+
+    /* task page */
+    #page-header h1, #taskEmoji, #progressEmoji {
+        font-size: 28px;
+    }
+
+    #page-header {
+        padding: 30px;
+    }
+
+    #newTask {
+        margin-left: 30px;
+    }
+
+    #tasksContainer {
+        font-size: 10px;
+    }
+
+    #tasksContainer td {
+        line-height: 2;
+    }
+
+    /* focus timer */
+    #focus-banner {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 9px 25px;
+    }
+
+    #focusTimer {
+        overflow-y: auto;
+    }
+
+    #focusTimer img {
+        width: 250px;
+        height: 250px;
+    }
+
+    #completeTaskConfirmDialog {
+        box-sizing: border-box;
+    }
+
+    #completeTaskConfirmDialog p {
+        line-height: 2;
+    }
+
+    #focus-controls {
+        margin-bottom: 10px;
+    }
+
+    /* progress page */
+    #tasksCompleted {
+        width: 65%;
+    }
+
+    #inProgressTable, #completedTable {
+        font-size: 13px;
+    }
+
+    #inProgressBody, #completedBody{
+        font-size: 11px;
+    }
 }
 
 /* mobile */
@@ -883,6 +996,9 @@ th {
         font-size: 12px;
     }
 
+    #noTasks {
+        padding: 30px 45px 15px 35px;
+    }
     nav {
         width: 100%;
         box-sizing: border-box;
@@ -1098,6 +1214,11 @@ th {
         box-sizing: border-box;
         padding: 15px;
         overflow-y: auto;
+    }
+
+    #namePromptDialog {
+        height: fit-content;
+        padding-bottom: 25px;
     }
 
     .dialogHeader {
