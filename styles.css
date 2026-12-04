@@ -335,6 +335,15 @@ nav ul li a.active:hover {
     cursor: pointer;
 }
 
+dialog {
+    color: var(--black);
+    color-scheme: light;
+}
+
+dialog input, dialog select, dialog button {
+    color: var(--black);
+}
+
 /* new task dialog box */
 #newTaskDialogBox {
     width: 600px;
@@ -991,9 +1000,6 @@ th {
 
 /* mobile */
 @media screen and (max-width: 768px) {
-    #dialog {
-        color: var(--black);
-    }
 
     #reset {
         font-size: 12px;
