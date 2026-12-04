@@ -1060,6 +1060,10 @@ th {
         padding-left: 45px;
     }
 
+    #noTasks {
+        font-size: 11px;
+    }
+
     /* task page */
     #page-header {
         padding: 20px;
@@ -1214,6 +1218,10 @@ th {
         box-sizing: border-box;
         padding: 15px;
         overflow-y: auto;
+    }
+
+    dialog input, dialog, select, dialog textarea {
+        font-size: 16px;
     }
 
     #namePromptDialog {
