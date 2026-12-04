@@ -340,8 +340,13 @@ function displayTask(task) {
     // edit button in task name column
     taskNameCell.appendChild(editButton);
     // focus button in progress column
-    taskFocusCell.appendChild(focusButton);
-    taskFocusCell.appendChild(completeButton);
+    const taskActions = document.createElement("div");
+    taskActions.classList.add("taskActions");
+
+    taskActions.appendChild(focusButton);
+    taskActions.appendChild(completeButton);
+    taskFocusCell.appendChild(taskActions);
+
     taskTableBody.appendChild(taskRow);
 
     // when edit button is clicked
