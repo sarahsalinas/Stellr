@@ -796,6 +796,7 @@ th {
 #timerCountDown {
     font-size: 90px;
     line-height: 1.2;
+    margin: 40px 0;
 }
 
 #focus-controls {
